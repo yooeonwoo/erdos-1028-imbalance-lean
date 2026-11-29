@@ -21,3 +21,7 @@ For the lower bound, fix a colouring and divide the vertices into two consecutiv
 Build with `lake build` using the pinned Lean and Mathlib v4.35.0-rc2 toolchain. The local verification transcript is written to `.lake/verification.txt`. Given a checkout of Formal Conjectures, run `python3 scripts/check-upstream.py /path/to/formal-conjectures` to repeat the byte comparisons at the pinned revision.
 
 The source attribution and bibliographic references are recorded in [formalization.yaml](formalization.yaml). The proof code was written independently using Mathlib.
+
+## Development & Verification
+- **Production:** Under human maintainer direction (`Eonwoo Yoo`), the AI coding agent (`Codex in Orca (gpt-6.2-astra)`) drafted the original Lean 4 proof modules and packaging from the cited mathematical sources and pinned upstream statements.
+- **Self-assessment:** The maintainer (`Eonwoo Yoo`) audited statement and definition fidelity, Mathlib-only source originality, `0 sorry` outside `Challenge.lean`, standard axioms (`propext`, `Classical.choice`, `Quot.sound`), and independent verification via `lake build`, `leanchecker`, and Palomar Comparator (Lean, NanoDa, and con-ron). No independent human domain-expert mathematical referee has reviewed the proof.
