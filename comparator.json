@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "definition_names": [],
+  "theorem_names": [
+    "Erdos1028.erdos_1028",
+    "Erdos1028.erdos_1028.variants.lower_bound",
+    "Erdos1028.erdos_1028.variants.upper_bound",
+    "Erdos1028.erdos_1028.variants.erdos_spencer"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
